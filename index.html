@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katta Kiran Kumar | DevOps Engineer</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a66c2, #004182);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+      .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+   }
+
+  header {
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #334155;
+  }
+
+ header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+header p {
+  font-size: 18px;
+  color: #cbd5f5;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  object-fit: cover;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+section {
+  margin-top: 40px;
+}
+
+section h2 {
+  font-size: 26px;
+  color: #38bdf8;
+  margin-bottom: 15px;
+  border-left: 5px solid #38bdf8;
+  padding-left: 10px;
+}
+
+.about p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #d1d5db;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  background-color: #020617;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(56,189,248,0.1);
+}
+
+.skill-card h3 {
+  margin-bottom: 10px;
+  color: #22d3ee;
+  font-size: 20px;
+}
+
+.skill-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skill-card ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid #1e293b;
+}
+
+        footer {
+            text-align: center;
+            background: #0a66c2;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<img src="https://${azurerm_storage_account.portfolio_sa.name}.blob.core.windows.net/${azurerm_storage_container.images.name}/${azurerm_storage_blob.profile_photo.name}"
+     class="profile-pic"
+     alt="Profile Photo">
+
+<div class="container">
+<header>
+    <h1>Katta Kiran Kumar</h1>
+    <p>DevOps / Cloud Engineer</p>
+</header>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <section>
+        <h2>Profile Summary</h2>
+        <div class="card">
+            <p>
+                Motivated and detail-oriented Computer Science graduate (2026) with hands-on experience 
+                in Cloud and DevOps technologies. Skilled in Azure Cloud, Terraform, Docker, Kubernetes, and Git. 
+                Experienced in deploying and managing multi-tier applications with strong understanding of 
+                infrastructure provisioning, containerization, and orchestration.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h2>Education</h2>
+        <div class="card">
+            <p><strong>B.Tech in Computer Science Engineering</strong></p>
+            <p>Dr. Paulraj Engineering College | 2026</p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Technical Skills</h2>
+        <div class="card skills">
+            <span>Microsoft Azure</span>
+            <span>Terraform</span>
+            <span>Git</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>3-Tier Architecture Deployment on Azure</h3>
+            <p><strong>Tools:</strong> Azure (VMs, VNet Peering), Nginx, Tomcat, MySQL</p>
+            <ul>
+                <li>Designed and deployed scalable 3-tier architecture using Azure Virtual Machines</li>
+                <li>Configured networking with VNet peering</li>
+                <li>Set up Nginx as a web server</li>
+                <li>Deployed application on Tomcat server</li>
+                <li>Managed MySQL database backend</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>3-Tier Application Deployment Using Docker (Vcube Project)</h3>
+            <p><strong>Tools:</strong> Azure VM, Docker</p>
+            <ul>
+                <li>Containerized application components using Docker</li>
+                <li>Managed multi-container architecture</li>
+                <li>Deployed containers on Azure Virtual Machine</li>
+                <li>Monitored and maintained container performance</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+        <h2>Certifications</h2>
+        <div class="card">
+            <p><strong>Azure Cloud with DevOps</strong></p>
+            <p>Vcube Software Solutions</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Katta Kiran Kumar | DevOps Portfolio</p>
+</footer>
+
+</body>
+</html>
